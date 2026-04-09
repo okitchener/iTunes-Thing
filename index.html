@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iTunes Lab</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>iTunes Search</h1>
+
+        <form id="searchForm" class="search-form">
+            <input type="text" id="searchTerm" placeholder="Search artist, song, movie..." required>
+
+            <select id="mediaType">
+                <option value="all">All</option>
+                <option value="music">Music</option>
+                <option value="podcast">Podcast</option>
+                <option value="tvShow">TV Show</option>
+                <option value="audiobook">Audiobook</option>
+            </select>
+
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="status"></p>
+        <div id="results" class="results-grid"></div>
+    </div>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="ajax.js"></script>
+</body>
+</html>
